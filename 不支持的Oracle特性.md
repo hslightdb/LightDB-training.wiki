@@ -4,3 +4,4 @@
 4. pipeline
 5. 可变长度数组
 6. SQL内联pl/sql函数
+7. rowid，ctid模拟实现
