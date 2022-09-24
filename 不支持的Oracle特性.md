@@ -9,3 +9,5 @@
 9. alter table modify partition   ->使用drop partition/add partition代替
 10. 22.3之前的版本，null和''语义不完全等价，22.3版本开始，null和''等价，和oracle行为一致。参见https://www.cnblogs.com/zhjh256/p/16694142.html
 11. LightDB 22.2及之前版本substr(str,m,n)，如果n是负数，则行为和Oracle不兼容。参见https://www.csdn.net/tags/NtzaQgysMjU3MS1ibG9n.html。lightdb 22.3 oracle模式完全兼容oracle substr行为。
+12. 语句级异常回滚而非事务级。lightdb 22.3兼容
+13. commit之后可以继续fetch。lightdb 22.3兼容
