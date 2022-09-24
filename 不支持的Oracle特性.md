@@ -2,7 +2,7 @@
 2. alter table modify    -> alter table change;
 3. 自治事务语法，使用嵌套存储过程
 4. pipeline管道函数
-5. 可变长度数组  
+5. pl/sql可变长度数组  
 6. SQL内联pl/sql函数(19c新特性)
 7. 原生rowid，ctid模拟实现
 8. 不支持的优化器提示：
@@ -11,3 +11,4 @@
 11. LightDB 22.2及之前版本substr(str,m,n)，如果n是负数，则行为和Oracle不兼容。参见https://www.csdn.net/tags/NtzaQgysMjU3MS1ibG9n.html。lightdb 22.3 oracle模式完全兼容oracle substr行为。
 12. 语句级异常回滚而非事务级。lightdb 22.3兼容
 13. commit之后可以继续fetch。lightdb 22.3兼容
+14. 分布式下不支持dml带rownum，可以通过with cte(select pk from t limit m,n) update t set ... where pk in (select pk from cte);变通实现。
