@@ -8,3 +8,4 @@
 8. 不支持的优化器提示：
 9. alter table modify partition   ->使用drop partition/add partition代替
 10. 22.3之前的版本，null和''语义不完全等价，22.3版本开始，null和''等价，和oracle行为一致。参见https://www.cnblogs.com/zhjh256/p/16694142.html
+11. LightDB 22.2及之前版本substr(str,m,n)，如果n是负数，则行为和Oracle不兼容。参见https://www.csdn.net/tags/NtzaQgysMjU3MS1ibG9n.html。lightdb 22.3 oracle模式完全兼容oracle substr行为。
