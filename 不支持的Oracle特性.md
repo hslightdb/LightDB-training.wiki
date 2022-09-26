@@ -12,3 +12,7 @@
 12. 语句级异常回滚而非事务级。lightdb 22.3兼容
 13. commit之后可以继续fetch。lightdb 22.3兼容
 14. 分布式下不支持dml带rownum，可以通过with cte(select pk from t limit m,n) update t set ... where pk in (select pk from cte);变通实现。
+
+## 不兼容的pl/sql特性
+1.不支持嵌套表作为存储过程的入参。
+2.包外引用包内的嵌套表变量，不支持schema+嵌套表变量方式。
