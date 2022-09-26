@@ -17,7 +17,7 @@
 1. 不支持嵌套表作为存储过程的入参。
 2. 包外引用包内的变量，不支持schema模式，如schema.包名.变量是不支持的，包括嵌套表变量。
 3. 嵌套表不支持在包中通过构造器初始化。
-4. alter type schema1.typeC2 RENAME TO schema1.typeC3;   --不支持schema+类型名的变名操作。
+4. alter type schema1.typeC2 RENAME TO schema1.typeC3;   --不支持schema.类型名的变名操作。
 5. 嵌套表不支持集合运算。
 6. TYPE ColorsNoNulls IS TABLE OF VARCHAR(20) NOT NULL; 嵌套表不支持声明 NOT NULL。
 7. 包中不支持定义嵌套表为伪类型。
