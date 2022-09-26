@@ -21,5 +21,5 @@
 5. 嵌套表不支持集合运算。
 6. TYPE ColorsNoNulls IS TABLE OF VARCHAR(20) NOT NULL; 嵌套表不支持声明 NOT NULL。
 7. 包中不支持定义嵌套表为伪类型。
-8. oracle支持匿名块声明过程，lightdb不支持。
+8. 不支持在匿名块中声明过程。
 9. 匿名块无法调用包中的游标。
