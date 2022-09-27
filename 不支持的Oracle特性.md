@@ -14,7 +14,7 @@
 14. 分布式下不支持dml带rownum，可以通过with cte(select pk from t limit m,n) update t set ... where pk in (select pk from cte);变通实现。
 
 ## 不兼容的pl/sql特性
-1. 不支持嵌套表作为存储过程的入参。
+1. 不支持嵌套表和联合数组作为存储过程的入参。
 2. 包外引用包内的变量，不支持schema模式，如schema.包名.变量是不支持的，包括嵌套表变量和联合数组。
 3. 嵌套表不支持在包中通过构造器初始化。
 4. alter type schema1.typeC2 RENAME TO schema1.typeC3;   --不支持schema.类型名的变名操作。
