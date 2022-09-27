@@ -24,3 +24,4 @@
 8. 不支持在匿名块中声明过程。
 9. 匿名块无法调用包中的游标。
 10. 包中联合数组，嵌套表不支持fetch bulk collect into。
+11. 不支持自定义异常，如rate_exception exception;
