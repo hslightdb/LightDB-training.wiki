@@ -26,4 +26,4 @@
 10. 包中联合数组，嵌套表不支持fetch bulk collect into。
 11. 不支持自定义异常，如rate_exception exception;
 12. Cursor Variables cannot be declared as part of a package。游标变量不能作为包的成员，该规则从22.2到22.3做了变更。若用户使用了，则业务代码需要变更。
-13. 模式A.包1调用模式B.包2过程，通过lt_dump导出，lt_restore导入到新库时，在新库执行模式A.包1调用模式B.包2过程，模式B.包2的行为可能不生效，因导出包的依赖性不做先后顺序检查。
+
