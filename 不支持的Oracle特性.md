@@ -25,3 +25,4 @@
 9. 匿名块无法调用包中的游标。
 10. 包中联合数组，嵌套表不支持fetch bulk collect into。
 11. 不支持自定义异常，如rate_exception exception;
+12. Cursor Variables cannot be declared as part of a package。游标变量不能作为包的成员，该规则从22.2到22.3做了变更。若用户使用了，则业务代码需要变更。
