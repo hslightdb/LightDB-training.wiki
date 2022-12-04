@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment-->
 
-  |   |   |   |  
+特性|PostgreSQL|Oracle|LightDB|  
 -- | -- | -- | -- | --
   |   |   |   |  
   |   |   |   |  
