@@ -4,7 +4,7 @@
 <!--StartFragment-->
 
 特性 | PostgreSQL | Oracle <=11g | Oracle >=12c | LightDB >=22.3 | MySQL <=5.7 | MySQL >=8.0 | MariaDB >=10.3 |  
--- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- 
   |   |   |   |   |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
