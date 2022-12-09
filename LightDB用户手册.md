@@ -8,3 +8,6 @@
 * MySQL到LightDB开发指南：https://www.hs.net/lightdb/docs/LightDB%20compare%20with%20MySQL(5.7-8.0).pdf
 * Oracle到LightDB数据库迁移示例：https://www.hs.net/lightdb/docs/Oracle%20%E8%BF%81%E7%A7%BBLightDB%E7%94%A8%E4%BE%8B.pdf
 * MySQL到LightDB数据库迁移示例：https://www.hs.net/lightdb/docs/MySQL%E8%BF%81%E7%A7%BBLightDB%E7%94%A8%E4%BE%8B.pdf
+* LightDB数据库月内部署培训ppt：链接: https://pan.baidu.com/s/11UtMvRvVHed3PbU6n_13iA 提取码: awyy 复制这段内容后打开百度网盘手机App，操作更方便哦
+* LightDB介绍PPT1: 链接: https://pan.baidu.com/s/1n1F1LnHTjgBXs85pK6d-ZA 提取码: i8x2 复制这段内容后打开百度网盘手机App，操作更方便哦
+* LightDB介绍PPT2 51talk版：https://www.bilibili.com/video/BV1Ua411K7xo/
