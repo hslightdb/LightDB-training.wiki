@@ -11,3 +11,4 @@
 * LightDB数据库月内部署培训ppt：链接: https://pan.baidu.com/s/11UtMvRvVHed3PbU6n_13iA 提取码: awyy 复制这段内容后打开百度网盘手机App，操作更方便哦
 * LightDB介绍PPT1: 链接: https://pan.baidu.com/s/1n1F1LnHTjgBXs85pK6d-ZA 提取码: i8x2 复制这段内容后打开百度网盘手机App，操作更方便哦
 * LightDB介绍PPT2 51talk版：https://www.bilibili.com/video/BV1Ua411K7xo/
+* lightdb学习材料：链接: https://pan.baidu.com/s/1jCsI4fVge5zcxYPwE0j0Cw 提取码: fs5h 复制这段内容后打开百度网盘手机App，操作更方便哦
